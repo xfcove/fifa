@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .con {
+      border: 2px solid black;
+      display: grid;
+      grid-template-columns: 200px 100px 200px;
+      grid-template-rows: 200px 100px 200px;
+    }
+    .item {
+      background: white;
+    }
+    .two,
+    .eight {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .four,
+    .six {
+      display: grid;
+      grid-template-rows: repeat(3, 1fr);
+    }
+    .one,
+    .three,
+    .sevean,
+    .nine {
+      place-items: center;
+      display: grid;
+      grid-template-rows: repeat(2, 1fr);
+      grid-template-columns: repeat(2, 1fr);
+      background-color: #fff;
+      border: 40px solid #05a14a;
+      box-shadow: 10px 10px 1px black;
+    }
+    .three {
+      background-color: #fff;
+      border: 40px solid #ffde07;
+    }
+    .sevean {
+      background-color: #fff;
+      border: 40px solid #ed2027;
+    }
+    .nine {
+      background-color: #fff;
+      border: 40px solid #254399;
+    }
+    .cap {
+      width: 30px;
+      height: 30px;
+      border: 1px solid black;
+      border-radius: 100%;
+    }
+
+    .one .cap {
+      background-color: #01a24b;
+    }
+
+    .three .cap {
+      background-color: #ffde07;
+    }
+
+    .sevean .cap {
+      background-color: #ed2027;
+    }
+
+    .nine .cap {
+      background-color: #254399;
+    }
+    .two,
+    .eight {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+    }
+    .four,
+    .six {
+      grid-template-rows: repeat(3, 1fr);
+      grid-template-columns: repeat(6, 1fr);
+    }
+    /* Row 2 ke elements (4, 5, 6) ko target karne ke liye */
+    .two .box:nth-child(3n + 5),
+    .two .box:nth-child(6) {
+      background-color: #ffde07;
+    }
+    .four .box:nth-child(n + 8):nth-child(-n + 12),
+    .four .box:nth-child(2) {
+      background-color: #05a14a; /* Green path color */
+    }
+    .eight .box:nth-child(3n + 2):nth-child(-n + 14),
+    .eight .box:nth-child(13) {
+      background-color: #ffde07; /* Jo rang dena ho */
+    }
+    .six .box:nth-child(n + 7):nth-child(-n + 11),
+    .six .box:nth-child(17) {
+      background-color: #254399; /* Blue path color */
+    }
+    .five {
+      border: 1px solid;
+    }
+    .box {
+      border: 1px solid black;
+    }
+  </style>
+  <body>
+    <div class="con">
+      <div class="item one">
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+      </div>
+      <div class="item two">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+      </div>
+      <div class="item three">
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+      </div>
+      <div class="item four">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+      </div>
+      <div class="item five"></div>
+      <div class="item six">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+      </div>
+      <div class="item sevean">
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+      </div>
+      <div class="item eight">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+      </div>
+      <div class="item nine">
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+        <div class="cap"></div>
+      </div>
+    </div>
+  </body>
+</html>
